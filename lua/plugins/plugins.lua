@@ -64,7 +64,7 @@ return {
 				"clangd",
 				"lua_ls",
 				"jdtls",
-				"pyright",
+				"basedpyright",
 				-- "r_language_server",
 				"rust_analyzer",
 			},
